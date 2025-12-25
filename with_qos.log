@@ -1,0 +1,31 @@
+------------------------------------------------------------
+Server listening on UDP port 5001
+UDP buffer size:  208 KByte (default)
+------------------------------------------------------------
+[  1] local 10.0.0.1 port 5001 connected with 10.0.0.3 port 32813
+[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams
+[  1] 0.0000-1.0000 sec   195 KBytes  1.60 Mbits/sec   0.017 ms 0/136 (0%)
+[  1] 1.0000-2.0000 sec   191 KBytes  1.56 Mbits/sec   0.016 ms 0/133 (0%)
+[  1] 2.0000-3.0000 sec   192 KBytes  1.58 Mbits/sec   0.014 ms 0/134 (0%)
+[  1] 3.0000-4.0000 sec   192 KBytes  1.58 Mbits/sec   0.021 ms 0/134 (0%)
+[  1] 4.0000-5.0000 sec   192 KBytes  1.58 Mbits/sec   0.031 ms 0/134 (0%)
+[  1] 5.0000-6.0000 sec   191 KBytes  1.56 Mbits/sec   0.014 ms 0/133 (0%)
+[  1] 6.0000-7.0000 sec   192 KBytes  1.58 Mbits/sec   0.015 ms 0/134 (0%)
+[  1] 7.0000-8.0000 sec   192 KBytes  1.58 Mbits/sec   0.023 ms 0/134 (0%)
+[  1] 8.0000-9.0000 sec   192 KBytes  1.58 Mbits/sec   0.020 ms 0/134 (0%)
+[  1] 9.0000-10.0000 sec   191 KBytes  1.56 Mbits/sec   0.013 ms 0/133 (0%)
+[  1] 10.0000-11.0000 sec   192 KBytes  1.58 Mbits/sec   0.011 ms 0/134 (0%)
+[  1] 11.0000-12.0000 sec   192 KBytes  1.58 Mbits/sec   0.014 ms 0/134 (0%)
+[  1] 12.0000-13.0000 sec   192 KBytes  1.58 Mbits/sec   0.005 ms 0/134 (0%)
+[  1] 13.0000-14.0000 sec   191 KBytes  1.56 Mbits/sec   0.023 ms 0/133 (0%)
+[  1] 14.0000-15.0000 sec   192 KBytes  1.58 Mbits/sec   0.032 ms 0/134 (0%)
+[  1] 15.0000-16.0000 sec   192 KBytes  1.58 Mbits/sec   0.018 ms 0/134 (0%)
+[  1] 16.0000-17.0000 sec   192 KBytes  1.58 Mbits/sec   0.019 ms 0/134 (0%)
+[  1] 17.0000-18.0000 sec   191 KBytes  1.56 Mbits/sec   0.016 ms 0/133 (0%)
+[  1] 18.0000-19.0000 sec   192 KBytes  1.58 Mbits/sec   0.021 ms 0/134 (0%)
+[  1] 19.0000-20.0000 sec   192 KBytes  1.58 Mbits/sec   0.033 ms 0/134 (0%)
+[  1] 0.0000-20.0049 sec  3.75 MBytes  1.57 Mbits/sec   0.018 ms 0/2678 (0%)
+[ ID] Interval       Transfer     Bandwidth
+[  1] 0.0000-21.9124 sec  2.50 MBytes   957 Kbits/sec
+[ ID] Interval       Transfer     Bandwidth
+[  1] 0.0000-21.9213 sec  2.50 MBytes   957 Kbits/sec
